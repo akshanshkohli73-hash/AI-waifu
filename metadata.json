@@ -1,0 +1,6 @@
+{
+  "name": "Riko Anime Companion",
+  "description": "Your 3D Anime Waifu Assistant powered by Gemini. Features interactive 3D VRM animations, voice chat, lip-sync, tasks, and notes with full tsundere personality.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
